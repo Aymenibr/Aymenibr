@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="59" height="26" viewBox="0 0 59 26" role="img" aria-label="IIS">
+  <title>IIS</title>
+  <rect width="59" height="26" rx="4" fill="#0078D4" />
+  <g transform="translate(9, 5)">
+    <rect x="1.5" y="1.5" width="5.5" height="5.5" rx="0.6" fill="#FFFFFF"/><rect x="8.8" y="1.5" width="5.5" height="5.5" rx="0.6" fill="#FFFFFF" opacity="0.88"/><rect x="1.5" y="8.8" width="5.5" height="5.5" rx="0.6" fill="#FFFFFF" opacity="0.88"/><rect x="8.8" y="8.8" width="5.5" height="5.5" rx="0.6" fill="#FFFFFF"/>
+  </g>
+  <text x="31" y="17.2" font-family="Verdana, Geneva, DejaVu Sans, Inter, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">IIS</text>
+</svg>

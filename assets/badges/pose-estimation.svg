@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="149" height="26" viewBox="0 0 149 26" role="img" aria-label="Pose Estimation">
+  <title>Pose Estimation</title>
+  <rect width="149" height="26" rx="4" fill="#0D9488" />
+  <g transform="translate(9, 5)">
+    <circle cx="8" cy="2.6" r="1.9" fill="#FFFFFF"/><line x1="8" y1="4.5" x2="8" y2="9.6" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/><line x1="3" y1="6.4" x2="13" y2="6.4" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/><line x1="8" y1="9.6" x2="4.4" y2="14.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/><line x1="8" y1="9.6" x2="11.6" y2="14.2" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <text x="31" y="17.2" font-family="Verdana, Geneva, DejaVu Sans, Inter, sans-serif" font-size="12.5" font-weight="600" fill="#FFFFFF">Pose Estimation</text>
+</svg>

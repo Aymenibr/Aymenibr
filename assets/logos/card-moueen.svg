@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 84" width="180" height="84" role="img" aria-label="MOUEEN Health Platform">
+  <title>MOUEEN Health Platform</title>
+  <rect x="0.75" y="0.75" width="178.50" height="82.50" rx="14" ry="14" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.5" />
+  <g transform="translate(27, 23)">
+    <!-- Minimalist medical/health emblem -->
+    <rect x="0" y="0" width="38" height="38" rx="10" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2" />
+    <path d="M 19 9.5 V 28.5 M 9.5 19 H 28.5" stroke="#059669" stroke-width="3.2" stroke-linecap="round" opacity="0.24" />
+    <path d="M 8 19 H 14 L 16.8 13 L 20.6 25 L 23.8 16.5 L 26 19 H 30" fill="none" stroke="#059669" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Bilingual Wordmark -->
+    <text x="50" y="21" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="800" letter-spacing="0.06em" fill="#09090B">MOUEEN</text>
+    <text x="50.5" y="33.5" font-family="JetBrains Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="600" letter-spacing="0.08em" fill="#059669">HEALTH · مُعين</text>
+  </g>
+</svg>
