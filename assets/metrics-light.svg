@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="img" aria-labelledby="metrics-light-title metrics-light-desc">
+  <title id="metrics-light-title">Production Engineering Telemetry</title>
+  <desc id="metrics-light-desc">Four-column engineering metrics: 24,800+ daily verifications across 10 partner APIs, 92% latency reduction from 2.5s to 200ms, 200+ daily hospital CV sessions, and 45% support time cut via Ameyo integration.</desc>
+
+  <defs>
+    <style>
+      .sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+    </style>
+  </defs>
+
+  <!-- Surface Container -->
+  <rect x="0.5" y="0.5" width="1199" height="119" rx="12" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Column Hairline Dividers -->
+  <line x1="300" y1="20" x2="300" y2="100" stroke="#E4E4E7" stroke-width="1" />
+  <line x1="600" y1="20" x2="600" y2="100" stroke="#E4E4E7" stroke-width="1" />
+  <line x1="900" y1="20" x2="900" y2="100" stroke="#E4E4E7" stroke-width="1" />
+
+  <!-- Column 1 -->
+  <g transform="translate(32, 0)">
+    <rect x="0" y="20" width="20" height="2" rx="1" fill="#059669" />
+    <text x="0" y="58" class="mono" font-size="30" font-weight="700" letter-spacing="-0.02em" fill="#09090B">24,800+</text>
+    <text x="0" y="82" class="sans" font-size="13" font-weight="600" fill="#09090B">Daily Verifications</text>
+    <text x="0" y="100" class="mono" font-size="11" font-weight="400" fill="#52525B">10 Partner APIs</text>
+  </g>
+
+  <!-- Column 2 -->
+  <g transform="translate(332, 0)">
+    <rect x="0" y="20" width="20" height="2" rx="1" fill="#059669" />
+    <text x="0" y="58" class="mono" font-size="30" font-weight="700" letter-spacing="-0.02em" fill="#09090B">92%</text>
+    <text x="0" y="82" class="sans" font-size="13" font-weight="600" fill="#09090B">Latency Reduction</text>
+    <text x="0" y="100" class="mono" font-size="11" font-weight="400" fill="#52525B">2.5s → 200ms</text>
+  </g>
+
+  <!-- Column 3 -->
+  <g transform="translate(632, 0)">
+    <rect x="0" y="20" width="20" height="2" rx="1" fill="#059669" />
+    <text x="0" y="58" class="mono" font-size="30" font-weight="700" letter-spacing="-0.02em" fill="#09090B">200+</text>
+    <text x="0" y="82" class="sans" font-size="13" font-weight="600" fill="#09090B">Daily Hospital CV Sessions</text>
+    <text x="0" y="100" class="mono" font-size="11" font-weight="400" fill="#52525B">MyCare Pose Engine</text>
+  </g>
+
+  <!-- Column 4 -->
+  <g transform="translate(932, 0)">
+    <rect x="0" y="20" width="20" height="2" rx="1" fill="#059669" />
+    <text x="0" y="58" class="mono" font-size="30" font-weight="700" letter-spacing="-0.02em" fill="#09090B">45%</text>
+    <text x="0" y="82" class="sans" font-size="13" font-weight="600" fill="#09090B">Support Time Cut</text>
+    <text x="0" y="100" class="mono" font-size="11" font-weight="400" fill="#52525B">Ameyo Integration</text>
+  </g>
+</svg>

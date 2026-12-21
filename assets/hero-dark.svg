@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="hero-dark-title hero-dark-desc">
+  <title id="hero-dark-title">Aiman Al-Haimi — Software Engineer, AI Systems, Backend &amp; Cloud</title>
+  <desc id="hero-dark-desc">Dark mode hero banner featuring Aiman Al-Haimi, availability status pill, and minimalist AI pipeline vector artwork.</desc>
+
+  <defs>
+    <clipPath id="card-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="279" rx="14" />
+    </clipPath>
+
+    <pattern id="dot-grid-dark" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#27272A" />
+    </pattern>
+
+    <radialGradient id="emerald-glow-dark" cx="80%" cy="50%" r="42%" fx="80%" fy="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.025" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="rule-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27272A" stop-opacity="1" />
+      <stop offset="75%" stop-color="#27272A" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+      @keyframes statusPulseDark {
+        0% {
+          stroke-width: 1;
+          stroke-opacity: 0.7;
+        }
+        50% {
+          stroke-width: 7;
+          stroke-opacity: 0.08;
+        }
+        100% {
+          stroke-width: 1;
+          stroke-opacity: 0.7;
+        }
+      }
+      @keyframes flowDashDark {
+        to {
+          stroke-dashoffset: -36;
+        }
+      }
+      .pulse-ring {
+        animation: statusPulseDark 2.4s ease-in-out infinite;
+      }
+      .trace-flow {
+        stroke-dasharray: 6 12;
+        animation: flowDashDark 2.2s linear infinite;
+      }
+      .trace-flow-delay {
+        stroke-dasharray: 6 12;
+        animation: flowDashDark 2.2s linear infinite;
+        animation-delay: -1.1s;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse-ring, .trace-flow, .trace-flow-delay {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="280" fill="#09090B" />
+    <!-- Subtle architectural dot grid -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#dot-grid-dark)" opacity="0.7" />
+    <!-- Subtle radial emerald glow behind right pipeline -->
+    <rect x="0" y="0" width="1200" height="280" fill="url(#emerald-glow-dark)" />
+
+    <!-- Left Typography Zone -->
+    <!-- Status Pill -->
+    <rect x="56" y="42" width="428" height="28" rx="14" fill="#10B981" fill-opacity="0.08" stroke="#10B981" stroke-opacity="0.32" stroke-width="1" />
+    <circle class="pulse-ring" cx="73" cy="56" r="4" fill="none" stroke="#10B981" stroke-width="2" stroke-opacity="0.5" />
+    <circle cx="73" cy="56" r="3.5" fill="#10B981" />
+    <text x="88" y="60" class="mono" font-size="10.2" font-weight="600" letter-spacing="0.07em" fill="#10B981">OPEN TO HIGH-IMPACT AI &amp; CLOUD ROLES • RIYADH / REMOTE</text>
+
+    <!-- Primary Name -->
+    <text x="56" y="138" class="sans" font-size="46" font-weight="700" letter-spacing="-0.03em" fill="#FAFAFA">Aiman Al-Haimi</text>
+
+    <!-- Subtitle -->
+    <text x="56" y="176" class="sans" font-size="19" font-weight="400" letter-spacing="-0.01em" fill="#A1A1AA">Software Engineer — AI Systems, Backend &amp; Cloud</text>
+
+    <!-- Hairline Rule -->
+    <line x1="56" y1="208" x2="620" y2="208" stroke="url(#rule-fade-dark)" stroke-width="1" />
+
+    <!-- Technical Spec Footer -->
+    <text x="56" y="232" class="mono" font-size="11" font-weight="500" letter-spacing="0.06em" fill="#A1A1AA">SYSTEMS ARCHITECTURE <tspan fill="#10B981">·</tspan> PRODUCTION COMPUTER VISION <tspan fill="#10B981">·</tspan> CLOUD INFRASTRUCTURE</text>
+
+    <!-- Right Minimalist Pipeline Artwork -->
+    <g id="pipeline-art-dark">
+      <!-- Blueprint Corner Crosshairs -->
+      <g stroke="#27272A" stroke-width="1" stroke-linecap="square">
+        <line x1="766" y1="40" x2="778" y2="40" />
+        <line x1="772" y1="34" x2="772" y2="46" />
+        <line x1="1142" y1="40" x2="1154" y2="40" />
+        <line x1="1148" y1="34" x2="1148" y2="46" />
+        <line x1="766" y1="240" x2="778" y2="240" />
+        <line x1="772" y1="234" x2="772" y2="246" />
+        <line x1="1142" y1="240" x2="1154" y2="240" />
+        <line x1="1148" y1="234" x2="1148" y2="246" />
+      </g>
+
+      <!-- Faint Blueprint Bounds -->
+      <line x1="786" y1="40" x2="1134" y2="40" stroke="#27272A" stroke-width="1" stroke-dasharray="2 6" opacity="0.7" />
+      <line x1="786" y1="240" x2="1134" y2="240" stroke="#27272A" stroke-width="1" stroke-dasharray="2 6" opacity="0.7" />
+
+      <!-- Vertical Reference Axis through Center Node -->
+      <line x1="960" y1="62" x2="960" y2="113" stroke="#27272A" stroke-width="1" stroke-dasharray="3 4" />
+      <line x1="960" y1="167" x2="960" y2="218" stroke="#27272A" stroke-width="1" stroke-dasharray="3 4" />
+      <circle cx="960" cy="59" r="3" fill="#09090B" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.2" />
+      <circle cx="960" cy="221" r="3" fill="#09090B" stroke="#27272A" stroke-width="1.2" />
+
+      <!-- Base Orthogonal Pipeline Traces -->
+      <g fill="none" stroke="#27272A" stroke-width="1.25">
+        <path d="M 874 95 H 890 V 128 H 906" />
+        <path d="M 874 185 H 890 V 152 H 906" />
+        <path d="M 1014 128 H 1030 V 95 H 1046" />
+        <path d="M 1014 152 H 1030 V 185 H 1046" />
+      </g>
+
+      <!-- Animated Emerald Signal Flow -->
+      <g fill="none" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" opacity="0.9">
+        <path class="trace-flow" d="M 874 95 H 890 V 128 H 906" />
+        <path class="trace-flow-delay" d="M 874 185 H 890 V 152 H 906" />
+        <path class="trace-flow" d="M 1014 128 H 1030 V 95 H 1046" />
+        <path class="trace-flow-delay" d="M 1014 152 H 1030 V 185 H 1046" />
+      </g>
+
+      <!-- Port Terminal Dots -->
+      <g fill="#09090B" stroke="#10B981" stroke-width="1.25">
+        <circle cx="874" cy="95" r="2.5" />
+        <circle cx="874" cy="185" r="2.5" />
+        <circle cx="906" cy="128" r="2.5" />
+        <circle cx="906" cy="152" r="2.5" />
+        <circle cx="1014" cy="128" r="2.5" />
+        <circle cx="1014" cy="152" r="2.5" />
+        <circle cx="1046" cy="95" r="2.5" />
+        <circle cx="1046" cy="185" r="2.5" />
+      </g>
+
+      <!-- Input Node 1 -->
+      <rect x="778" y="78" width="96" height="34" rx="6" fill="#18181B" stroke="#27272A" stroke-width="1" />
+      <text x="826" y="98.5" text-anchor="middle" class="mono" font-size="9" font-weight="500" letter-spacing="0.06em" fill="#FAFAFA">SENSORS / CV</text>
+
+      <!-- Input Node 2 -->
+      <rect x="778" y="168" width="96" height="34" rx="6" fill="#18181B" stroke="#27272A" stroke-width="1" />
+      <text x="826" y="188.5" text-anchor="middle" class="mono" font-size="9" font-weight="500" letter-spacing="0.06em" fill="#FAFAFA">PARTNER API</text>
+
+      <!-- Central AI Engine Node -->
+      <rect x="902" y="109" width="116" height="62" rx="10" fill="none" stroke="#10B981" stroke-opacity="0.18" stroke-width="1" />
+      <rect x="906" y="113" width="108" height="54" rx="8" fill="#18181B" stroke="#10B981" stroke-opacity="0.85" stroke-width="1.25" />
+      <text x="960" y="136.5" text-anchor="middle" class="mono" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#FAFAFA">AI ENGINE</text>
+      <text x="960" y="152.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="500" letter-spacing="0.06em" fill="#10B981">200ms P95</text>
+
+      <!-- Output Node 1 -->
+      <rect x="1046" y="78" width="96" height="34" rx="6" fill="#18181B" stroke="#27272A" stroke-width="1" />
+      <text x="1094" y="98.5" text-anchor="middle" class="mono" font-size="9" font-weight="500" letter-spacing="0.06em" fill="#FAFAFA">CLOUD RUN</text>
+
+      <!-- Output Node 2 -->
+      <rect x="1046" y="168" width="96" height="34" rx="6" fill="#18181B" stroke="#27272A" stroke-width="1" />
+      <text x="1094" y="188.5" text-anchor="middle" class="mono" font-size="9" font-weight="500" letter-spacing="0.06em" fill="#FAFAFA">TELEMETRY</text>
+
+      <!-- Subtle Caption under Frame -->
+      <text x="960" y="256" text-anchor="middle" class="mono" font-size="8.5" font-weight="500" letter-spacing="0.12em" fill="#A1A1AA" opacity="0.65">RUNTIME TOPOLOGY · RIYADH / GCP</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="14" fill="none" stroke="#27272A" stroke-width="1" />
+</svg>
